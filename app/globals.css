@@ -439,3 +439,24 @@ h1, h2, h3, .display, .chapter-title, .job-title, .e-title, .contents span, .pt 
 .film-media { background: #000; }
 .film-media video:not(.is-mini), .film-media img { object-fit: cover !important; }
 @media (max-width: 860px) { .film { height: auto !important; } }
+
+/* ── Standardised layout: one sheet width for every page, one body size ── */
+:root { --body-size: clamp(14px, 1.2vw, 17px); --sheet: min(1120px, calc(100vw - 200px)); --measure: 640px; }
+.col { max-width: none !important; width: var(--sheet); padding-left: 0 !important; padding-right: 0 !important; }
+.about { width: auto !important; margin-left: 0 !important; }
+/* text blocks share the same left edge and line length on every page */
+.contents, .chapter > .intro, .chapter > .story, .job-title, .job .job-meta, .job > .story, .featured-links, .page-turn, .foot, .running-head, .chapter-title, .sec { max-width: var(--measure); }
+.contents a { grid-template-columns: auto 1fr !important; }
+/* media spans the sheet, left-aligned with the text */
+.wide { width: 100% !important; max-width: 1000px; left: 0 !important; transform: none !important; }
+.ig-row.two { width: 100% !important; max-width: 700px; }
+/* one body size everywhere (home was 10% larger) */
+.intro.big p, .intro p, .story p, .lead, .card-lead, .points li { font-size: var(--body-size) !important; line-height: 1.65 !important; }
+.lead { font-style: normal !important; }
+@media (max-width: 860px) {
+  :root { --body-size: 14px; }
+  .col { width: auto; padding-left: 22px !important; padding-right: 22px !important; }
+  .ig-row.two { max-width: none; }
+}
+.tile.feature { align-items: flex-start !important; justify-content: flex-start !important; }
+.tile.feature figcaption { text-align: left !important; }

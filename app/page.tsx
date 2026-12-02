@@ -28,8 +28,8 @@ export default function Home() {
       {/* ── Contents ── */}
       <nav className="contents" aria-label="Contents">
         <span className="contents-label">Contents</span>
-        <Link href="/work/"><i>I</i><span>Work</span><em>Gorilla Gear, MagicPort</em></Link>
-        <Link href="/creative/"><i>II</i><span>Creative</span><em>Modelling and content</em></Link>
+        <Link href="/work/"><span>Work</span><em>Gorilla Gear, MagicPort</em></Link>
+        <Link href="/creative/"><span>Creative</span><em>Modelling and content</em></Link>
       </nav>
 
       <Footer />

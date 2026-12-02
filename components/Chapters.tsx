@@ -10,7 +10,6 @@ export function WorkChapter() {
     <>
       {/* ── I. Work ── */}
       <section className="chapter" id="work">
-        <p className="chapter-no">Chapter I</p>
         <h2 className="chapter-title">Work</h2>
         {work.intro && <div className="intro"><p className="lead">{work.intro}</p></div>}
 
@@ -51,7 +50,6 @@ export function CreativeChapter() {
     <>
       {/* ── II. Creative ── */}
       <section className="chapter" id="creative">
-        <p className="chapter-no">Chapter II</p>
         <h2 className="chapter-title">Creative</h2>
         <Text paras={c.intro} className="story" />
 

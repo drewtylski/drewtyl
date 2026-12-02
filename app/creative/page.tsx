@@ -9,7 +9,7 @@ export default function Page() {
     <>
       <RunningHead />
       <CreativeChapter />
-      <PageTurn prev={{ href: "/work/", label: "I · Work" }} next={{ href: "/", label: "The beginning" }} nextLabel="Start again" />
+      <PageTurn prev={{ href: "/work/", label: "Work" }} next={{ href: "/", label: "The beginning" }} nextLabel="Start again" />
       <Footer />
     </>
   );
